@@ -1,0 +1,8 @@
+{
+  "prompt": "hyper-detailed 19th-century naturalist scientific illustration of gradient descent optimization process, a polished spherical iron weight rolling downhill along the steepest path through a contoured error-surface landscape of rugged hills valleys and basins toward the global minimum basin at center, multiple faint iterative trails showing successive descent steps with subtle motion streaks on mossy rocks and eroded earth, in precise style of Ernst Haeckel and John Gould engravings -- fine delicate cross-hatched linework for naturalistic shading and texture, layered subtle earth-tone watercolor washes in muted ochre sienna raw umber olive green and soft Payne's gray, intricate surface details on lichen-covered boulders rippling water pools tangled roots and distant foliage implying realistic depth via linear perspective, central balanced composition with scientific observational accuracy and dynamic motion captured through blurred contours, high-resolution etching quality, aged paper texture, no modern gradients bold colors photographic lighting or flat vector shading --ar 16:9 --v 6.1 --q 2 --stylize 750 --chaos 15 --no vibrant hues, digital smoothness, atmospheric haze, drop shadows, sans-serif text, cartoon outlines",
+  "model": "Midjourney v6.1",
+  "concept": "gradient descent",
+  "tradition_name": "19th-century naturalist illustration",
+  "tradition_period": "1860s–1890s",
+  "tradition_approach": "Fine cross-hatching for shading/texture, muted earth tones, intricate natural details, and subtle motion blur to match Haeckel/Gould's scientific precision without modern photo-realism."
+}
